@@ -37,6 +37,8 @@ El archivo `llm_engine.py` mantiene la configuración de `Qwen/Qwen3-8B` en modo
 
 ## Ejecución en Colab
 
+https://colab.research.google.com/drive/1G_i5c6Y5rSGP7ZbtdUwNXMi8i9cvqxzz?usp=sharing
+
 Instalar dependencias:
 
 ```bash
